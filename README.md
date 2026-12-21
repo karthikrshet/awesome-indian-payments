@@ -6,7 +6,7 @@
 
 Building payments in India means handling UPI, several gateways, GST and a lot of Indian-specific data formats. This list gathers the open-source SDKs, local testing tools, validators and reference projects that save Indian developers time.
 
-**79 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**80 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -173,6 +173,7 @@ Let agents work with Indian payment and data APIs.
 - [developer-docs](https://github.com/ONDC-Official/developer-docs) - ONDC developer documentation.
 - [reference-implementations](https://github.com/ONDC-Official/reference-implementations) - ONDC reference apps.
 - [py-protocol-layer](https://github.com/ONDC-Official/py-protocol-layer) - Python protocol layer that abstracts ONDC details.
+- [ondc-sdk](https://github.com/ONDC-Official/ondc-sdk) - Official ONDC SDK.
 
 **[Back to top](#contents)**
 
