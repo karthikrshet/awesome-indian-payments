@@ -6,7 +6,7 @@
 
 Building payments in India means handling UPI, several gateways, GST and a lot of Indian-specific data formats. This list gathers the open-source SDKs, local testing tools, validators and reference projects that save Indian developers time.
 
-**78 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**79 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -156,6 +156,7 @@ Let agents work with Indian payment and data APIs.
 - [erpnext](https://github.com/frappe/erpnext) - Open-source ERP widely used by Indian businesses.
 - [Free-GST-Billing-Software](https://github.com/IamRamgarhia/Free-GST-Billing-Software) - Free GST invoice and billing software.
 - [itr-prep-skill](https://github.com/NidheeshJain/itr-prep-skill) - Claude skill that prepares Indian ITR filings.
+- [simple-invoicing-free-gst-billing-software](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software) - GST invoices, credit notes and e-way bills as PDF with GSTR-1 JSON export.
 
 **[Back to top](#contents)**
 
