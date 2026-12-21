@@ -6,7 +6,7 @@
 
 Building payments in India means handling UPI, several gateways, GST and a lot of Indian-specific data formats. This list gathers the open-source SDKs, local testing tools, validators and reference projects that save Indian developers time.
 
-**76 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**77 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -112,6 +112,7 @@ Test integrations offline, without real money or sandbox limits.
 - [upi-qr-code-payment-for-woocommerce](https://github.com/knit-pay/upi-qr-code-payment-for-woocommerce) - Direct UPI QR payments for WooCommerce stores.
 - [YouPI-PG](https://github.com/youpi-pg/YouPI-PG) - Self-hosted UPI and COD payment gateway.
 - [quick-upi](https://github.com/BioHazard786/quick-upi) - Android app that generates UPI QR codes from a Quick Settings tile.
+- [UPI-DeepLinked](https://github.com/ShahMalavS/UPI-DeepLinked) - Example of UPI deep linking in an Android app.
 
 **[Back to top](#contents)**
 
