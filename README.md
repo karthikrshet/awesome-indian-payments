@@ -6,7 +6,7 @@
 
 Building payments in India means handling UPI, several gateways, GST and a lot of Indian-specific data formats. This list gathers the open-source SDKs, local testing tools, validators and reference projects that save Indian developers time.
 
-**70 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**72 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -120,6 +120,8 @@ Let agents work with Indian payment and data APIs.
 - [agent-skills](https://github.com/cashfree/agent-skills) - Cashfree skills for AI agents.
 - [agent-tools-js](https://github.com/cashfree/agent-tools-js) - Cashfree tools for JavaScript agents.
 - [MCP-India-Stack](https://github.com/rehan1020/MCP-India-Stack) - MCP server for GSTIN, IFSC, PAN, UPI, pincode and HSN/SAC lookups.
+- [Paylane-Support-Agent](https://github.com/karthikrshet/Paylane-Support-Agent) - Payments support agent for refunds, card verification and escalations with a policy guard.
+- [ekam](https://github.com/karthikrshet/ekam) - MCP proxy that stops agents from charging or refunding twice when a tool call is retried.
 
 **[Back to top](#contents)**
 
