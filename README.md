@@ -6,7 +6,7 @@
 
 Building payments in India means handling UPI, several gateways, GST and a lot of Indian-specific data formats. This list gathers the open-source SDKs, local testing tools, validators and reference projects that save Indian developers time.
 
-**74 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**75 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -70,6 +70,7 @@ Building payments in India means handling UPI, several gateways, GST and a lot o
 - [payu](https://github.com/tzsk/payu) - PayU gateway for Laravel with payment verification.
 - [node-ccavenue](https://github.com/nitishk1316/node-ccavenue) - CCAvenue integration for Node.js.
 - [python-pay-ccavenue](https://github.com/kdpisda/python-pay-ccavenue) - CCAvenue integration for Python.
+- [laravel-paytm-wallet](https://github.com/anandsiddharth/laravel-paytm-wallet) - Paytm wallet integration for Laravel using the official PHP SDK.
 
 **[Back to top](#contents)**
 
