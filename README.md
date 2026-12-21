@@ -6,7 +6,7 @@
 
 Building payments in India means handling UPI, several gateways, GST and a lot of Indian-specific data formats. This list gathers the open-source SDKs, local testing tools, validators and reference projects that save Indian developers time.
 
-**72 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**73 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -84,6 +84,7 @@ Route across gateways, retry smartly and reconcile.
 - [hyperswitch-card-vault](https://github.com/juspay/hyperswitch-card-vault) - Rust storage system for sensitive card data.
 - [hyperswitch-reconciliation](https://github.com/juspay/hyperswitch-reconciliation) - Modular reconciliation engine in Rust.
 - [InvarPay](https://github.com/karthikrshet/InvarPay) - AI-native payment orchestration and reconciliation modeled on high-concurrency gateways.
+- [hyperswitch-prism](https://github.com/juspay/hyperswitch-prism) - One library to integrate many payment processors.
 
 **[Back to top](#contents)**
 
