@@ -6,7 +6,7 @@
 
 Building payments in India means handling UPI, several gateways, GST and a lot of Indian-specific data formats. This list gathers the open-source SDKs, local testing tools, validators and reference projects that save Indian developers time.
 
-**77 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**78 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -135,6 +135,7 @@ Let agents work with Indian payment and data APIs.
 - [ifsc](https://github.com/razorpay/ifsc) - IFSC codes dataset and libraries.
 - [ifsc-api](https://github.com/razorpay/ifsc-api) - Standalone API for IFSC lookups.
 - [rbiparser](https://github.com/zerodha/rbiparser) - Downloads and cleans RBI bank data (IFSC, MICR, addresses).
+- [Indian-Banks-Data](https://github.com/kaustubhk24/Indian-Banks-Data) - Free API and dataset for Indian bank details.
 
 **[Back to top](#contents)**
 
