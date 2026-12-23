@@ -6,7 +6,7 @@
 
 Building payments in India means handling UPI, several gateways, GST and a lot of Indian-specific data formats. This list gathers the open-source SDKs, local testing tools, validators and reference projects that save Indian developers time.
 
-**80 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
+**68 hand-picked projects**, reviewed and updated every week. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -64,13 +64,9 @@ Building payments in India means handling UPI, several gateways, GST and a lot o
 ## Paytm, PayU and CCAvenue
 
 - [paytm-pg-php-sdk](https://github.com/paytm/paytm-pg-php-sdk) - Paytm payment gateway SDK for PHP.
-- [paytm-allinonesdk-flutter](https://github.com/paytm/paytm-allinonesdk-flutter) - Paytm All-in-One SDK for Flutter.
 - [Paytm_Payments_Android_Sample_Apps](https://github.com/paytm/Paytm_Payments_Android_Sample_Apps) - Paytm Android sample apps.
-- [indipay](https://github.com/softon/indipay) - Laravel package for CCAvenue, PayUMoney, EBS and other Indian gateways.
 - [payu](https://github.com/tzsk/payu) - PayU gateway for Laravel with payment verification.
-- [node-ccavenue](https://github.com/nitishk1316/node-ccavenue) - CCAvenue integration for Node.js.
 - [python-pay-ccavenue](https://github.com/kdpisda/python-pay-ccavenue) - CCAvenue integration for Python.
-- [laravel-paytm-wallet](https://github.com/anandsiddharth/laravel-paytm-wallet) - Paytm wallet integration for Laravel using the official PHP SDK.
 
 **[Back to top](#contents)**
 
@@ -104,15 +100,11 @@ Test integrations offline, without real money or sandbox limits.
 ## UPI
 
 - [upiqr](https://github.com/bhar4t/upiqr) - TypeScript library that generates NPCI UPI QR codes and intent links.
-- [upi-link](https://github.com/souravray/upi-link) - Generates UPI deep links per the UPI linking spec.
 - [linkpe](https://github.com/PtPrashantTripathi/linkpe) - Node.js API for shareable UPI payment links.
-- [react-native-upi](https://github.com/nitish24p/react-native-upi) - Add UPI payments to React Native apps.
-- [flutter_upi](https://github.com/samarthagarwal/flutter_upi) - Flutter plugin to invoke UPI apps and read the response.
 - [upi-pg](https://github.com/Centre-for-Information-Technology-India/upi-pg) - Free UPI QR code and payment link generator.
 - [upi-qr-code-payment-for-woocommerce](https://github.com/knit-pay/upi-qr-code-payment-for-woocommerce) - Direct UPI QR payments for WooCommerce stores.
 - [YouPI-PG](https://github.com/youpi-pg/YouPI-PG) - Self-hosted UPI and COD payment gateway.
 - [quick-upi](https://github.com/BioHazard786/quick-upi) - Android app that generates UPI QR codes from a Quick Settings tile.
-- [UPI-DeepLinked](https://github.com/ShahMalavS/UPI-DeepLinked) - Example of UPI deep linking in an Android app.
 
 **[Back to top](#contents)**
 
@@ -134,7 +126,6 @@ Let agents work with Indian payment and data APIs.
 
 - [ifsc](https://github.com/razorpay/ifsc) - IFSC codes dataset and libraries.
 - [ifsc-api](https://github.com/razorpay/ifsc-api) - Standalone API for IFSC lookups.
-- [rbiparser](https://github.com/zerodha/rbiparser) - Downloads and cleans RBI bank data (IFSC, MICR, addresses).
 - [Indian-Banks-Data](https://github.com/kaustubhk24/Indian-Banks-Data) - Free API and dataset for Indian bank details.
 
 **[Back to top](#contents)**
@@ -143,8 +134,6 @@ Let agents work with Indian payment and data APIs.
 
 - [anon-aadhaar](https://github.com/anon-aadhaar/anon-aadhaar) - Zero-knowledge protocol to prove Aadhaar identity privately.
 - [pyaadhaar](https://github.com/tanmoysrt/pyaadhaar) - Decodes Aadhaar QR codes and XML.
-- [aadhaar-validator](https://github.com/dinsaw/aadhaar-validator) - Validates Aadhaar numbers and VIDs.
-- [gst](https://github.com/tk120404/gst) - GSTIN regex and checksum validation.
 - [format-utils](https://github.com/mastermunj/format-utils) - Validates Indian mobile, PAN, Aadhaar, GST and more.
 - [bharat-utils](https://github.com/Yogeshwaran73/bharat-utils) - Zero-dependency helpers for PAN, GSTIN, IFSC, UPI and rupee formatting.
 
@@ -173,7 +162,6 @@ Let agents work with Indian payment and data APIs.
 - [developer-docs](https://github.com/ONDC-Official/developer-docs) - ONDC developer documentation.
 - [reference-implementations](https://github.com/ONDC-Official/reference-implementations) - ONDC reference apps.
 - [py-protocol-layer](https://github.com/ONDC-Official/py-protocol-layer) - Python protocol layer that abstracts ONDC details.
-- [ondc-sdk](https://github.com/ONDC-Official/ondc-sdk) - Official ONDC SDK.
 
 **[Back to top](#contents)**
 
